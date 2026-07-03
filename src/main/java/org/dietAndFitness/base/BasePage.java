@@ -1,4 +1,4 @@
-package org.dietAndFitness.base.pages;
+package org.dietAndFitness.base;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
@@ -25,10 +25,5 @@ public class BasePage {
     public void clickLogin(){
         click(loginBtn);
     }
-
-//    public void clickRegister(){
-//       click();
-//    }
-
 
 }

@@ -1,8 +1,8 @@
 package hybridTests;
 
-import api.BaseAPITest;
+import org.dietAndFitness.base.BaseAPITest;
 import org.testng.annotations.BeforeClass;
-import ui.BaseUITest;
+import org.dietAndFitness.base.BaseUITest;
 
 public class HybridBaseTest extends BaseUITest{
 

@@ -1,10 +1,5 @@
 package org.dietAndFitness.models;
 
-import lombok.Getter;
-import lombok.NoArgsConstructor;
-import lombok.Setter;
-
-@NoArgsConstructor
 public class LoginUser {
 
     private String username;

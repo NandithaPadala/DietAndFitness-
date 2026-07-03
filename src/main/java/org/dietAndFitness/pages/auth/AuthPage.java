@@ -1,14 +1,12 @@
-package org.dietAndFitness.base.pages.auth;
+package org.dietAndFitness.pages.auth;
 
-import org.dietAndFitness.base.pages.BasePage;
-import org.dietAndFitness.base.pages.user.UserDashboardPage;
-import org.dietAndFitness.base.pages.user.UserPage;
-import org.dietAndFitness.base.utility.WaitUtility;
+import org.dietAndFitness.base.BasePage;
+import org.dietAndFitness.pages.user.UserPage;
+import org.dietAndFitness.util.WaitUtility;
 import org.dietAndFitness.models.LoginUser;
 import org.dietAndFitness.models.RegisterUser;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
-import org.openqa.selenium.support.ui.Wait;
 
 public class AuthPage extends BasePage {
 

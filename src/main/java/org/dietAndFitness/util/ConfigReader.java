@@ -1,4 +1,4 @@
-package org.dietAndFitness.base.utility;
+package org.dietAndFitness.util;
 
 import java.io.IOException;
 import java.io.InputStream;

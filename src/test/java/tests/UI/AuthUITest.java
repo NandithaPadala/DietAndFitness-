@@ -1,22 +1,23 @@
-package ui;
+package tests.UI;
 
-import org.dietAndFitness.base.pages.auth.AuthPage;
-import org.dietAndFitness.base.pages.user.UserDashboardPage;
-import org.dietAndFitness.base.pages.user.UserPage;
-import org.dietAndFitness.base.utility.WaitUtility;
+import org.dietAndFitness.base.BaseUITest;
+import org.dietAndFitness.pages.auth.AuthPage;
+import org.dietAndFitness.pages.user.UserPage;
 import org.dietAndFitness.models.LoginUser;
 import org.dietAndFitness.models.RegisterUser;
-import org.dietAndFitness.services.AuthService;
+import org.dietAndFitness.util.DriverManager;
+import org.openqa.selenium.WebDriver;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 import providers.TestDataSource;
 
-public class AuthUITest extends BaseUITest{
+public class AuthUITest extends BaseUITest {
 
     AuthPage auth;
+    WebDriver driver = DriverManager.getDriver();
 
-    @Test(dataProvider = "userCreds", dataProviderClass = TestDataSource.class)
-    public void testUIUserLogin(LoginUser user) throws InterruptedException {
+    @Test(dataProvider = "validUserData", dataProviderClass = TestDataSource.class)
+    public void testUIUserLogin(LoginUser user){
         auth = new AuthPage(driver);
 
         // Step 1 : Traverse to Login Nav link

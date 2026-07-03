@@ -1,12 +1,10 @@
 package hybridTests;
 
-import api.BaseAPITest;
 import io.restassured.path.json.JsonPath;
 import io.restassured.response.Response;
-import org.dietAndFitness.base.pages.user.UserDashboardPage;
-import org.dietAndFitness.base.pages.user.UserPage;
 import org.dietAndFitness.models.LoginUser;
 import org.dietAndFitness.services.AuthService;
+import org.dietAndFitness.util.DriverManager;
 import org.openqa.selenium.JavascriptExecutor;
 import org.testng.Assert;
 import org.testng.annotations.Test;
@@ -16,7 +14,7 @@ public class HybridDashboardTest extends  HybridBaseTest{
 
     String authToken;
 
-    @Test(dataProvider = "adminCreds", dataProviderClass = TestDataSource.class)
+    @Test(dataProvider = "validAdminData", dataProviderClass = TestDataSource.class)
     public void apiTokenInjection(LoginUser user){
         AuthService auth = new AuthService();
 
@@ -35,7 +33,7 @@ public class HybridDashboardTest extends  HybridBaseTest{
         refresh();
 
         // Step 3 : Inject the JWT Token into the browser's Local Storage using JavaScript
-        JavascriptExecutor js = (JavascriptExecutor) driver;
+        JavascriptExecutor js = (JavascriptExecutor) DriverManager.getDriver();
         js.executeScript("window.localStorage.setItem('token', '" + authToken + "');");
         refresh();
 

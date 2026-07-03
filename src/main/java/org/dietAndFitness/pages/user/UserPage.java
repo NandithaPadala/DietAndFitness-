@@ -1,8 +1,6 @@
-package org.dietAndFitness.base.pages.user;
+package org.dietAndFitness.pages.user;
 
-import org.dietAndFitness.base.pages.BasePage;
-import org.dietAndFitness.base.utility.WaitUtility;
-import org.dietAndFitness.services.UserService;
+import org.dietAndFitness.base.BasePage;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 
